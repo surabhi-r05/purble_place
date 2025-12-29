@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Game</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@600;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<div class="game">
+
+  <div class="bg"></div>
+  <div class="bg-overlay"></div>
+
+  <header class="hud">
+    <div>⏱ <span id="clock">60</span>s</div>
+    <div>⭐ <span id="score">0</span></div>
+  </header>
+
+  <!-- CUSTOMERS -->
+  <div class="customers left" id="customersLeft"></div>
+  <div class="customers right" id="customersRight"></div>
+
+  <!-- STOVE -->
+  <div class="stove" id="stove">
+    <img src="assets/steam.gif" class="steam">
+
+    <div class="pan" id="pan">Drop ingredients</div>
+
+    <div class="plate" id="plate">Plate empty</div>
+
+    <div class="controls">
+      <button id="packBtn">📦 Pack</button>
+      <button id="serveBtn" disabled>🍽 Serve</button>
+      <button id="collectBtn" disabled>💰 Collect</button>
+    </div>
+  </div>
+
+  <!-- INGREDIENT TRAY -->
+  <div class="tray" id="inventory"></div>
+
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>
